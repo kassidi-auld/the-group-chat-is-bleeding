@@ -1,6 +1,22 @@
 # The Group Chat is Bleeding
 
-A mobile-first campus social deduction game by an HBCU computer science scholar. Next.js App Router + TypeScript + Tailwind + Framer Motion + Socket.IO. No account, app download, or paid service required.
+A mobile-first, real-time multiplayer web application for campus social deduction games. Designed for 4–10 players to join a shared room and interact from their own devices, without creating an account.
+
+## Portfolio overview
+
+**Technologies:** Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Socket.IO, Node.js, Docker
+
+**What this project demonstrates**
+
+- Responsive, mobile-first interfaces with accessible controls and reduced-motion support.
+- Real-time multiplayer synchronization, shared room state, reconnect handling, and server-side validation.
+- Reusable frontend components and a typed client/server protocol.
+- Automated verification of game rules, privacy boundaries, timers, and duplicate actions.
+- Documented deployment workflow and architectural tradeoffs.
+
+The implementation is a playable single-process prototype. The project documentation records 12 passing engine tests, a passing TypeScript check and production build, and a four-client WebSocket smoke test. Browser visual QA and production deployment validation remain outstanding; no public hosted demo is claimed.
+
+For developer setup, see [Run](#run). For technical details, see [Architecture](#architecture) and [State and security](#state-and-security).
 
 ## Run
 
